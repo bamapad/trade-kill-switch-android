@@ -1,0 +1,1 @@
+# trade-kill-switch-android
